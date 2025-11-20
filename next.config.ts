@@ -26,4 +26,8 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+const withNextIntl = createNextIntlPlugin({
+  requestConfig: "./features/i18n/request.ts",
+});
+
+export default withNextIntl(nextConfig);
